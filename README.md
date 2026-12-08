@@ -5,6 +5,12 @@ A dashboard recreated from the course demo using CSS Grid and vanilla JavaScript
 **Student** Hala Jaber 
 **University ID** University ID: 202404820
 
+Evaluation:
+7/10
+1. icons are not svg
+2. 3d heart is not working. 
+3. animation is not as needed. 
+
 ## Features
 
 - Responsive dashboard with a sidebar, two animation panels, and a scrollable lesson on HTML, CSS, and JavaScript.
